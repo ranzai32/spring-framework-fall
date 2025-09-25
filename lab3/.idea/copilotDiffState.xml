@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/resources/application.properties">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/resources/application.properties" />
+              <option name="originalContent" value="# таск 3 - конфигурация postgres для эффективного использования&#10;spring.application.name=lab3&#10;&#10;# database configuration&#10;spring.datasource.url=jdbc:postgresql://localhost:5432/lab3db&#10;spring.datasource.username=postgres&#10;spring.datasource.password=postgres&#10;spring.datasource.driver-class-name=org.postgresql.Driver&#10;&#10;# jpa configuration&#10;spring.jpa.hibernate.ddl-auto=update&#10;spring.jpa.show-sql=true&#10;spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect&#10;spring.jpa.properties.hibernate.format_sql=true&#10;&#10;# connection pool settings для эффективности&#10;spring.datasource.hikari.maximum-pool-size=10&#10;spring.datasource.hikari.minimum-idle=5&#10;spring.datasource.hikari.connection-timeout=30000&#10;spring.datasource.hikari.idle-timeout=600000&#10;spring.datasource.hikari.max-lifetime=1800000&#10;&#10;# logging&#10;logging.level.org.springframework.context.event=DEBUG&#10;" />
+              <option name="updatedContent" value="# таск 3 - конфигурация postgres для эффективного использования&#10;spring.application.name=lab3&#10;&#10;# database configuration&#10;spring.datasource.url=jdbc:postgresql://localhost:5432/lab3db&#10;spring.datasource.username=postgres&#10;spring.datasource.password=postgres&#10;spring.datasource.driver-class-name=org.postgresql.Driver&#10;&#10;# jpa configuration&#10;spring.jpa.hibernate.ddl-auto=update&#10;spring.jpa.show-sql=true&#10;spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect&#10;spring.jpa.properties.hibernate.format_sql=true&#10;&#10;# connection pool settings для эффективности&#10;spring.datasource.hikari.maximum-pool-size=10&#10;spring.datasource.hikari.minimum-idle=5&#10;spring.datasource.hikari.connection-timeout=30000&#10;spring.datasource.hikari.idle-timeout=600000&#10;spring.datasource.hikari.max-lifetime=1800000&#10;&#10;# logging&#10;logging.level.org.springframework.context.event=DEBUG" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/resources/init_db.sql">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/resources/init_db.sql" />
+              <option name="originalContent" value="-- скрипт для создания базы данных lab3db&#10;CREATE DATABASE lab3db;&#10;&#10;-- подключение к базе данных&#10;\c lab3db;&#10;&#10;-- создание пользователя (опционально)&#10;-- CREATE USER lab3user WITH PASSWORD 'password';&#10;-- GRANT ALL PRIVILEGES ON DATABASE lab3db TO lab3user;&#10;" />
+              <option name="updatedContent" value="-- скрипт для создания базы данных lab3db с правильными правами&#10;CREATE DATABASE lab3db;&#10;&#10;-- подключение к базе данных&#10;\c lab3db;&#10;&#10;-- создание пользователя с правильными правами&#10;CREATE USER lab3user WITH PASSWORD 'password';&#10;&#10;-- выдача всех прав на базу данных&#10;GRANT ALL PRIVILEGES ON DATABASE lab3db TO lab3user;&#10;&#10;-- выдача прав на схему public&#10;GRANT ALL ON SCHEMA public TO lab3user;&#10;&#10;-- выдача прав на создание объектов в схеме public&#10;GRANT CREATE ON SCHEMA public TO lab3user;&#10;&#10;-- выдача прав на использование схемы public&#10;GRANT USAGE ON SCHEMA public TO lab3user;&#10;&#10;-- выдача прав на все таблицы в схеме public (существующие и будущие)&#10;GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO lab3user;&#10;ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT ALL ON TABLES TO lab3user;&#10;&#10;-- выдача прав на последовательности (для auto increment)&#10;GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO lab3user;&#10;ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT ALL ON SEQUENCES TO lab3user;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

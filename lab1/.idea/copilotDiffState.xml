@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/java/com/example/consumingrest/RandomQuoteController.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/com/example/consumingrest/RandomQuoteController.java" />
+              <option name="originalContent" value="package com.example.consumingrest;&#10;&#10;import org.springframework.web.bind.annotation.GetMapping;&#10;import org.springframework.web.bind.annotation.RequestMapping;&#10;import org.springframework.web.bind.annotation.RestController;&#10;&#10;@RestController&#10;@RequestMapping(&quot;/api&quot;)&#10;public class RandomQuoteController {&#10;    @GetMapping(&quot;/random&quot;)&#10;    public Quote getRandomQuote() {&#10;        // Здесь можно реализовать генерацию случайной цитаты&#10;        Value value = new Value(1L, &quot;Это случайная цитата&quot;);&#10;        return new Quote(&quot;success&quot;, value);&#10;    }&#10;}" />
+              <option name="updatedContent" value="package com.example.consumingrest;&#10;&#10;import org.springframework.web.bind.annotation.GetMapping;&#10;import org.springframework.web.bind.annotation.RequestMapping;&#10;import org.springframework.web.bind.annotation.RestController;&#10;&#10;@RestController&#10;@RequestMapping(&quot;/api&quot;)&#10;public class RandomQuoteController {&#10;    @GetMapping(&quot;/random&quot;)&#10;    public Quote getRandomQuote() {&#10;        // Здесь можно реализовать генерацию случайной цитаты&#10;        Value value = new Value(1L, &quot;Это случайная цитата&quot;);&#10;        return new Quote(&quot;success&quot;, value);&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

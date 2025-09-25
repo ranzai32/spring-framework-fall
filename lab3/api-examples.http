@@ -1,0 +1,67 @@
+# HTTP запросы для тестирования API
+
+### Проверка статуса приложения
+GET http://localhost:8080/api/health
+
+### Информация о приложении
+GET http://localhost:8080/api/info
+
+### Создание пользователя
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "name": "Иван Петров",
+  "email": "ivan@example.com"
+}
+
+### Создание еще одного пользователя
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "name": "Мария Сидорова",
+  "email": "maria@example.com"
+}
+
+### Получение всех пользователей
+GET http://localhost:8080/api/users
+
+### Получение пользователя по ID
+GET http://localhost:8080/api/users/1
+
+### Обновление пользователя
+PUT http://localhost:8080/api/users/1
+Content-Type: application/json
+
+{
+  "name": "Иван Иванов",
+  "email": "ivan.ivanov@example.com"
+}
+
+### Поиск пользователей по имени
+GET http://localhost:8080/api/users/search?name=Иван
+
+### Получение недавних пользователей
+GET http://localhost:8080/api/users/recent
+
+### Получение последних записей аудита
+GET http://localhost:8080/api/audit/recent
+
+### Получение аудита для конкретного пользователя
+GET http://localhost:8080/api/audit/User/1
+
+### Отправка системного уведомления
+POST http://localhost:8080/api/notifications/send?title=тестовое уведомление&message=это тестовое сообщение&type=info
+
+### Отправка уведомления об ошибке
+POST http://localhost:8080/api/notifications/send?title=ошибка системы&message=произошла критическая ошибка&type=error
+
+### Тест валидации (невалидный email)
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "name": "",
+  "email": "invalid-email"
+}
